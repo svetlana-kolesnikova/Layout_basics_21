@@ -1,0 +1,100 @@
+body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Боковое меню */
+        .sidebar {
+            height: 100vh;
+            background-color: #1e1e2f;
+            display: flex;
+            flex-direction: column;
+            padding-top: 20px;
+        }
+
+        /* Пункты меню */
+        .sidebar a {
+            display: flex;
+            align-items: center;
+            height: 50px;
+            margin: 5px 10px;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 8px;
+            padding: 0 10px;
+            transition: background 0.3s;
+        }
+
+        .sidebar a i, .sidebar a svg {
+            width: 24px;
+            height: 24px;
+            flex-shrink: 0;
+            margin-right: 10px;
+        }
+
+        .sidebar a span {
+            white-space: nowrap;
+            color: #fff;
+        }
+
+        .sidebar a:not(.logo-item):hover {
+            background-color: #0d6efd;
+            color: #fff;
+        }
+
+        .sidebar a:not(.logo-item):hover i,
+        .sidebar a:not(.logo-item):hover span {
+            color: #fff;
+        }
+
+        .sidebar a.logo-item {
+            background: none;
+            pointer-events: none;
+            position: relative;
+
+        }
+
+        /* Кнопка пользователя */
+        .sidebar .dropup > a {
+            display: flex;
+            align-items: center;
+            height: 50px;
+            margin: 5px 10px;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 8px;
+            padding: 0 10px;
+            transition: background 0.3s;
+        }
+
+        /* Hover кнопки пользователя */
+        .sidebar .dropup > a:hover {
+            background-color: #0d6efd;
+            color: #fff;
+        }
+
+        /* Выпадающее меню */
+        .sidebar .dropup .dropdown-menu {
+            width: 180px;                        /* ширина серого окна */
+            background-color: #6c757d;           /* серый фон */
+            border: none;
+            border-radius: 8px;
+            padding: 0;
+        }
+
+        /* Элементы внутри dropdown */
+        .sidebar .dropup .dropdown-item {
+            display: block;
+            width: 100%;
+            color: #fff;                         /* исходный цвет текста */
+            padding: 10px 15px;
+            border-radius: 0;
+            text-decoration: none;
+            transition: color 0.3s;              /* плавное изменение цвета */
+        }
+
+        /* Hover для элементов меню */
+        .sidebar .dropup .dropdown-item:hover {
+            background-color: transparent;       /* без синего фона */
+            color: #0d6efd;                      /* цвет текста меняется на синий */
+        }
