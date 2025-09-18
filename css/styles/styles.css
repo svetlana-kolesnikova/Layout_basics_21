@@ -1,11 +1,16 @@
-body {
+html, body {
             margin: 0;
             font-family: Arial, sans-serif;
+            height: 100%;
         }
 
         /* Боковое меню */
         .sidebar {
-            height: 100vh;
+            position: fixed;        /* фиксируем меню */
+            top: 0;
+            left: 0;
+            width: 16.6667%;        /* 2 колонки из 12 = 16.66% */
+            height: 100%;            /* тянем на всю высоту страницы */
             background-color: #1e1e2f;
             display: flex;
             flex-direction: column;
@@ -97,4 +102,29 @@ body {
         .sidebar .dropup .dropdown-item:hover {
             background-color: transparent;       /* без синего фона */
             color: #0d6efd;                      /* цвет текста меняется на синий */
+        }
+
+        .card-text {
+            font-size: 16px; /* уменьшаем размер текста */
+        }
+
+        .card-text small {
+            font-size: 12px; /* уменьшаем размер текста в <small> */
+        }
+
+        .btn-outline-primary {
+            color: gray;
+            border-color: gray;
+        }
+
+        .btn-outline-primary:hover {
+            background-color: gray;
+            border-color: gray;
+            color: white;
+        }
+
+        /* Контент с отступом слева, чтобы не перекрывать меню */
+        .content {
+            margin-left: 16.6667%;  /* равен ширине меню */
+            padding: 20px;
         }
