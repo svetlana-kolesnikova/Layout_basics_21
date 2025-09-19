@@ -54,8 +54,7 @@
             </div>
         </div>
         <!-- Контент занимает 10 колонок -->
-        <div class="content">
-            <div class="col-10">
+        <div class="col-10">
             <!-- Контент занимает оставшиеся 10 колонок -->
             <div class="row">
                 <div class="col-1 mt-5"></div>
@@ -65,25 +64,27 @@
                         <div class="col-5 mt-5">
                             <div class="card">
                                 <div class="card-body">
-                                    <form>
+                                    <form method="POST">
                                         <div class="mb-3">
-                                            <label for="exampleFormControlInput1" class="form-label mb-3">Имя</label>
-                                            <input type="email" class="form-control mb-3" id="exampleFormControlInput1">
+                                            <label for="name" class="form-label mb-3">Имя</label>
+                                            <input type="text" class="form-control mb-3" id="name" name="name" required>
                                         </div>
+
                                         <div class="mb-3">
-                                            <label for="exampleFormControlInput2" class="form-label mb-3">Почта</label>
+                                            <label for="email" class="form-label mb-3">Почта</label>
                                             <div class="input-group mb-3">
                                                 <span class="input-group-text" id="basic-addon1">@</span>
-                                                <input type="text" class="form-control" id="exampleFormControlInput2"
-                                                       aria-label="Username" aria-describedby="basic-addon1">
+                                                <input type="email" class="form-control" id="email" name="email"
+                                                       aria-label="Email" aria-describedby="basic-addon1" required>
                                             </div>
                                         </div>
+
                                         <div class="mb-3">
-                                            <label for="exampleFormControlTextarea1"
-                                                   class="form-label">Сообщение</label>
-                                            <textarea class="form-control" id="exampleFormControlTextarea1"
-                                                      rows="3"></textarea>
+                                            <label for="message" class="form-label">Сообщение</label>
+                                            <textarea class="form-control" id="message" name="message" rows="3"
+                                                      required></textarea>
                                         </div>
+
                                         <button type="submit" class="btn btn-primary w-45">Отправить</button>
                                     </form>
                                 </div>
@@ -112,7 +113,6 @@
                 </div>
                 <div class="col-1 mt-5"></div>
             </div>
-        </div>
         </div>
     </div>
 </div>
